@@ -8981,8 +8981,8 @@
               "description": "Acts like a basic plug",
               "dependencies": [],
               "required": [
-                { "erd": "0x0410", "name": "Matter Device On-Off Request", "length": 2 },
                 { "erd": "0x0402", "name": "Matter Device Identify Mode Request", "length": 1 },
+                { "erd": "0x0410", "name": "Matter Device On-Off Request", "length": 2 },
                 { "erd": "0x0411", "name": "Matter Device On-Off State", "length": 2 }
               ]
             },
