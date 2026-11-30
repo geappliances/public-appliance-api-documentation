@@ -72591,20 +72591,20 @@
       "offset": 0,
       "size": 1
     }, {
-      "name": "Oven Light Auto On During Cycle",
-      "type": "u8",
-      "bits": {
-        "offset": 3,
-        "size": 1
-      },
-      "offset": 0,
-      "size": 1
-    }, {
       "name": "Reserved",
       "type": "u8",
       "bits": {
         "offset": 3,
         "size": 5
+      },
+      "offset": 0,
+      "size": 1
+    }, {
+      "name": "Oven Light Auto On During Cycle",
+      "type": "u8",
+      "bits": {
+        "offset": 3,
+        "size": 1
       },
       "offset": 0,
       "size": 1
@@ -73431,6 +73431,89 @@
     "data": [{
       "name": "Enhanced Sabbath Observe 90 Minutes Before Sunset Status",
       "type": "bool",
+      "offset": 0,
+      "size": 1
+    }]
+  }, {
+    "name": "Enhanced Sabbath Cavity Selection Request",
+    "id": "0x5038",
+    "operations": ["read", "write", "publish", "subscribe"],
+    "description": "Requested cavity selection for Enhanced Sabbath heating. The client should request a selection supported by the Available Options ERD.",
+    "updateClass": {
+      "type": "event"
+    },
+    "data": [{
+      "name": "Enhanced Sabbath Cavity Selection",
+      "type": "enum",
+      "values": {
+        "0": "Upper",
+        "1": "Lower",
+        "2": "Both"
+      },
+      "offset": 0,
+      "size": 1
+    }]
+  }, {
+    "name": "Enhanced Sabbath Cavity Selection Status",
+    "id": "0x5039",
+    "operations": ["read", "publish", "subscribe"],
+    "description": "Cavity selection accepted for Enhanced Sabbath heating. The client should read this ERD to check the accepted selection.",
+    "updateClass": {
+      "type": "event"
+    },
+    "data": [{
+      "name": "Enhanced Sabbath Cavity Selection",
+      "type": "enum",
+      "values": {
+        "0": "Upper",
+        "1": "Lower",
+        "2": "Both"
+      },
+      "offset": 0,
+      "size": 1
+    }]
+  }, {
+    "name": "Enhanced Sabbath Cavity Selection Available Options",
+    "id": "0x503a",
+    "operations": ["read", "publish", "subscribe"],
+    "description": "Cavity selections supported for Enhanced Sabbath heating. The client should use this ERD to determine which selections may be requested.",
+    "updateClass": {
+      "type": "static"
+    },
+    "data": [{
+      "name": "Upper",
+      "type": "u8",
+      "bits": {
+        "offset": 0,
+        "size": 1
+      },
+      "offset": 0,
+      "size": 1
+    }, {
+      "name": "Lower",
+      "type": "u8",
+      "bits": {
+        "offset": 1,
+        "size": 1
+      },
+      "offset": 0,
+      "size": 1
+    }, {
+      "name": "Both",
+      "type": "u8",
+      "bits": {
+        "offset": 2,
+        "size": 1
+      },
+      "offset": 0,
+      "size": 1
+    }, {
+      "name": "Reserved",
+      "type": "u8",
+      "bits": {
+        "offset": 3,
+        "size": 5
+      },
       "offset": 0,
       "size": 1
     }]

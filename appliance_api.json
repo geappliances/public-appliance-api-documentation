@@ -4348,13 +4348,16 @@
             {
               "mask": "0x00000010",
               "name": "Enhanced Sabbath Override Settings",
-              "description": "Indicates that the appliance supports settings for overriding the Enhanced Sabbath schedule and start time.",
+              "description": "Indicates that the appliance supports settings for overriding the Enhanced Sabbath schedule, start time, and cavity selection.",
               "dependencies": [],
               "required": [
                 { "erd": "0x5034", "name": "Enhanced Sabbath Cooking Override Request", "length": 1 },
                 { "erd": "0x5035", "name": "Enhanced Sabbath Cooking Override Status", "length": 1 },
                 { "erd": "0x5036", "name": "Enhanced Sabbath Observe 90 Minutes Before Sunset Request", "length": 1 },
-                { "erd": "0x5037", "name": "Enhanced Sabbath Observe 90 Minutes Before Sunset Status", "length": 1 }
+                { "erd": "0x5037", "name": "Enhanced Sabbath Observe 90 Minutes Before Sunset Status", "length": 1 },
+                { "erd": "0x5038", "name": "Enhanced Sabbath Cavity Selection Request", "length": 1 },
+                { "erd": "0x5039", "name": "Enhanced Sabbath Cavity Selection Status", "length": 1 },
+                { "erd": "0x503A", "name": "Enhanced Sabbath Cavity Selection Available Options", "length": 1 }
               ]
             }
           ]
